@@ -1,0 +1,108 @@
+[
+  {
+    "name": "Customer Satisfaction Survey",
+    "questions": [
+      {
+        "type": "rating",
+        "headline": "How satisfied are you with our product?",
+        "required": true,
+        "scale": 5
+      },
+      {
+        "type": "openText",
+        "headline": "What do you like most about our product?",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Product Feedback",
+    "questions": [
+      {
+        "type": "rating",
+        "headline": "How would you rate the usability of our product?",
+        "required": true,
+        "scale": 5
+      },
+      {
+        "type": "openText",
+        "headline": "What features do you find most valuable?",
+        "required": true
+      },
+      {
+        "type": "openText",
+        "headline": "What improvements would you suggest?",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Feature Request",
+    "questions": [
+      {
+        "type": "multipleChoiceSingle",
+        "headline": "Which feature would you like to see next?",
+        "required": true,
+        "options": [
+          "Collaboration Tools",
+          "Advanced Analytics",
+          "Customization Options",
+          "Mobile App"
+        ]
+      },
+      {
+        "type": "openText",
+        "headline": "Please describe why this feature is important to you.",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Onboarding Experience Survey",
+    "questions": [
+      {
+        "type": "rating",
+        "headline": "How would you rate your onboarding experience?",
+        "required": true,
+        "scale": 5
+      },
+      {
+        "type": "nps",
+        "headline": "On a scale from 0 to 10, how likely are you to recommend our product to others?",
+        "required": true
+      },
+      {
+        "type": "openText",
+        "headline": "What could we do to improve the onboarding process?",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "General Feedback Survey",
+    "questions": [
+      {
+        "type": "rating",
+        "headline": "How would you rate the overall performance of our service?",
+        "required": true,
+        "scale": 5
+      },
+      {
+        "type": "multipleChoiceSingle",
+        "headline": "How often do you use our product?",
+        "required": true,
+        "options": [
+          "Daily",
+          "Weekly",
+          "Monthly",
+          "Rarely"
+        ]
+      },
+      {
+        "type": "openText",
+        "headline": "Do you have any additional comments or feedback?",
+        "required": true
+      }
+    ]
+  }
+]

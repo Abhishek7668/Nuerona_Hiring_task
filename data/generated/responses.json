@@ -1,0 +1,40 @@
+[
+  {
+    "survey_name": "Customer Satisfaction Survey",
+    "answers": [
+      5,
+      "I love the durability of the product; it feels built to last. The design is also very user-friendly, making it easy to use right out of the box."
+    ]
+  },
+  {
+    "survey_name": "Product Feedback",
+    "answers": [
+      "I find the product quite user-friendly, but there are a few quirks that could be improved for a smoother experience.",
+      4,
+      "It would be great to have more customization options for the dashboard to better suit individual needs."
+    ]
+  },
+  {
+    "survey_name": "Feature Request",
+    "answers": [
+      "Dark mode",
+      "As someone who often works late into the night, having a dark mode would significantly reduce eye strain and make it easier to focus on my tasks. It's become a standard feature in many applications, and I believe it would enhance the overall user experience."
+    ]
+  },
+  {
+    "survey_name": "Onboarding Experience Survey",
+    "answers": [
+      4,
+      9,
+      "I think it would be helpful to have more interactive tutorials during the onboarding process. Additionally, a follow-up session after the initial onboarding could help clarify any lingering questions or concerns."
+    ]
+  },
+  {
+    "survey_name": "General Feedback Survey",
+    "answers": [
+      4,
+      "Weekly",
+      "I appreciate the reliability of your service, but I think there could be more features to enhance the user experience. Customer support has been helpful, but response times can vary significantly."
+    ]
+  }
+]

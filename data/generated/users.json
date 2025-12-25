@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "role": "OWNER"
+  },
+  {
+    "name": "Michael Brown",
+    "email": "michael.brown@example.com",
+    "role": "MANAGER"
+  },
+  {
+    "name": "Sophia Garcia",
+    "email": "sophia.garcia@example.com",
+    "role": "MANAGER"
+  },
+  {
+    "name": "Raheem Patel",
+    "email": "raheem.patel@example.com",
+    "role": "MANAGER"
+  },
+  {
+    "name": "Emily Davis",
+    "email": "emily.davis@example.com",
+    "role": "MANAGER"
+  },
+  {
+    "name": "Liam Thompson",
+    "email": "liam.thompson@example.com",
+    "role": "MANAGER"
+  },
+  {
+    "name": "Chloe Martinez",
+    "email": "chloe.martinez@example.com",
+    "role": "MANAGER"
+  },
+  {
+    "name": "David Lee",
+    "email": "david.lee@example.com",
+    "role": "MANAGER"
+  },
+  {
+    "name": "Isabella Wang",
+    "email": "isabella.wang@example.com",
+    "role": "MANAGER"
+  },
+  {
+    "name": "Noah Robinson",
+    "email": "noah.robinson@example.com",
+    "role": "MANAGER"
+  }
+]
